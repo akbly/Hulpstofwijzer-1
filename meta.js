@@ -1,1 +1,1 @@
-window.CBG_META={"gegenereerd_iso": "2026-11-23", "gegenereerd_label": "23 november 2026", "aantal_producten": 19609, "aantal_hulpstoffen": 1439};
+window.CBG_META={"gegenereerd_iso": "2026-11-30", "gegenereerd_label": "30 november 2026", "aantal_producten": 19592, "aantal_hulpstoffen": 1438};
